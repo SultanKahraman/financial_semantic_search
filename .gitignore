@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Project specific - large files
+saved_models/
+indices/
+data_cache/
+logs/
+
+# OS
+.DS_Store
+
+# Large binary files
+*.faiss
+*.pkl
+*.pth
+*.bin
